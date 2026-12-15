@@ -12,7 +12,7 @@ permalink: /hobbies/
 {% assign mahjong_poster = site.static_files | where: "path", "/images/all-simple.webp" | first %}
 {% if mahjong_poster %}
 <figure class="mahjong-poster">
-  <img src="{{ '/images/all-simple.webp' | relative_url }}" alt="All simple: a manga-style illustration with a tanyao mahjong hand" width="1672" height="941">
+  <img src="{{ '/images/all-simple.webp' | relative_url }}" alt="All simple: a manga-style illustration with a suuankou mahjong hand" width="1672" height="941">
 </figure>
 {% endif %}
 
