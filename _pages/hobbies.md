@@ -9,10 +9,10 @@ permalink: /hobbies/
 
 ### Riichi Mahjong
 
-{% assign mahjong_poster = site.static_files | where: "path", "/images/all-simple.webp" | first %}
+{% assign mahjong_poster = site.static_files | where: "path", "/images/「All simple」.png" | first %}
 {% if mahjong_poster %}
 <figure class="mahjong-poster">
-  <img src="{{ '/images/all-simple.webp' | relative_url }}" alt="All simple: a manga-style illustration with a suuankou mahjong hand" width="1672" height="941">
+  <img src="{{ '/images/「All simple」.png' | relative_url }}" alt="All simple: a manga-style illustration with a suuankou mahjong hand" width="1672" height="941">
 </figure>
 {% endif %}
 
