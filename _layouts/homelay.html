@@ -2,10 +2,15 @@
 layout: default
 ---
 
-  <div id="homeid" class="col-sm-7 col-xs-12">
-	{{ content }}
-  </div>
-  
-  <div id="newsid" class="col-sm-5 col-xs-12" >
-	{% include sidebar.html %}
-  </div>
+<div id="homeid" class="col-md-7 col-12">
+  {{ content }}
+</div>
+
+<div id="newsid" class="col-md-5 col-12">
+  {% include sidebar.html %}
+</div>
+
+<div id="researchid" class="col-12">
+  {% capture research_content %}{% include personal-research.md %}{% endcapture %}
+  {{ research_content | markdownify }}
+</div>
