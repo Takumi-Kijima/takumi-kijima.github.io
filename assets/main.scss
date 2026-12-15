@@ -11,43 +11,160 @@ $baseurl: "{{ site.url }}{{ site.baseurl }}";
 @import "bootstrap";
 @import "SHB_css";
 
-/* Change background color to white and text color to black */
+/* Academic Blue: approved home page preview */
 body {
-    background-color: white;
-    color: black;
-    font-size: 16px;
+    background: #fff;
+    color: #334155;
+    font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-/* Change hyperlink colors */
-a {
-    color: blue; /* Change link color to blue */
+.container-fluid {
+    max-width: 1050px;
+    padding-left: 24px;
+    padding-right: 24px;
 }
 
-a:hover {
-    color: darkblue; /* Optionally, change hover color to dark blue */
+h1, h2, h3, h4, h5, h6 {
+    color: #173b60;
+    line-height: 1.3;
 }
 
-/* Update specific elements if needed */
-.navbar {
-    background-color: white; /* Change navbar background color if needed */
-    color: black; /* Change navbar text color if needed */
+h2, h3 {
+    font-size: 28px;
+    font-weight: 650;
+    margin: 0 0 16px;
 }
 
-/* Sidebar styles */
-.jumbotron {
-    background-color: #f0f0f0; /* Change background to light gray */
-    color: black; /* Change text color to black */
-    padding: 15px; /* Optional: Add some padding for better layout */
-    border: 1px solid #ccc; /* Optional: Add a border */
+p { margin: 0 0 16px; }
+a { color: #245c91; text-decoration: none; }
+a:hover { color: #173b60; text-decoration: underline; }
+
+.navbar.site-navbar {
+    background: #f2f6fa;
+    border-bottom: 1px solid #d7e2ed;
+    margin-bottom: 40px;
+    padding: 15px 24px;
 }
 
-.jumbotron h4,
-.jumbotron p,
-.jumbotron a {
-    color: black; /* Ensure all text elements within jumbotron are black */
+.site-navbar .navbar-brand {
+    color: #173b60;
+    font-size: 1rem;
+    font-weight: 700;
 }
 
-/* Change icon colors within jumbotron to light black */
-.jumbotron a i {
-    color: #333; /* Change icon color to light black */
+.site-navbar .navbar-nav .nav-link {
+    color: #294c70;
+    font-weight: 600;
+}
+
+.site-navbar .nav-link:hover, .site-navbar .nav-link:focus {
+    color: #173b60;
+    text-decoration: underline;
+}
+
+#newsid .jumbotron {
+    background: #f4f7fb;
+    color: #334155;
+    border: 1px solid #dbe5ef;
+    border-radius: 10px;
+    margin: 0;
+    padding: 24px 18px;
+}
+
+#newsid .jumbotron h4 {
+    color: #173b60;
+    font-size: 23px;
+    margin: 0 0 6px;
+}
+
+#newsid .jumbotron p { font-size: 15px; color: #475569; }
+
+#newsid .jumbotron img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 9px;
+    margin: 0 auto 12px;
+}
+
+.profile-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.profile-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #e5edf5;
+    border-radius: 8px;
+    color: #315f89;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.profile-links a svg {
+    fill: currentColor;
+    width: 22px;
+    height: 22px;
+}
+
+.profile-links a:hover, .profile-links a:focus {
+    background: #d4e3f0;
+    color: #173b60;
+}
+
+#researchid {
+    margin-top: 44px;
+    padding-top: 30px;
+    padding-bottom: 48px;
+    border-top: 1px solid #ccdbea;
+}
+
+#researchid h3 {
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e3ebf3;
+}
+
+#researchid h4 {
+    color: #244f76;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 30px 0 14px;
+    padding: 10px 14px;
+    background: #f1f5f9;
+    border-left: 4px solid #6b95bc;
+    border-radius: 0 5px 5px 0;
+}
+
+#researchid h3 + h4 { margin-top: 18px; }
+#researchid li { margin: 8px 0; }
+#researchid em { color: #526b82; }
+
+#gridid { padding-bottom: 48px; }
+#gridid h3 { font-size: 23px; margin-top: 28px; }
+#gridid li { margin: 8px 0; }
+.mahjong-poster {
+    margin: 20px auto 28px;
+    max-width: 680px;
+}
+.mahjong-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 767.98px) {
+    .navbar.site-navbar { margin-bottom: 26px; }
+    #newsid .jumbotron { margin-top: 16px; }
+    #researchid { margin-top: 32px; padding-top: 24px; }
+    h2, h3 { font-size: 25px; }
 }
